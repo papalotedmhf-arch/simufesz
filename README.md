@@ -1,0 +1,2 @@
+# simufesz
+Osmosis inversa simulacion 
